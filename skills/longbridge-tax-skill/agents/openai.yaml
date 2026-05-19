@@ -1,0 +1,4 @@
+interface:
+  display_name: "长桥月结单报税Skill"
+  short_description: "本地解析长桥月结单PDF并生成境外所得报税HTML草稿"
+  default_prompt: "Use $longbridge-tax-skill to build a local Longbridge monthly statement tax report from my PDFs."

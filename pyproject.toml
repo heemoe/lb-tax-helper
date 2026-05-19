@@ -1,0 +1,28 @@
+[project]
+name = "lb-tax-helper"
+version = "0.1.0"
+description = "Local tax helper for Longbridge monthly statement PDFs."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "pypdf>=6.0",
+]
+
+[project.scripts]
+lb-tax-helper = "lb_tax_helper.cli:main"
+
+[dependency-groups]
+dev = [
+  "pytest>=8.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/lb_tax_helper"]

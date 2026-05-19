@@ -1,0 +1,25 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Local secrets and environment overrides.
+.env
+.env.*
+!.env.example
+
+# Personal brokerage statements and derived private inputs.
+monthly-statements/
+statements/
+private/
+secrets/
+*H[0-9]*
+
+# Generated reports, extracted PDF text, and ad-hoc analysis output.
+output/
+tmp/
+reports/
+exports/
+parsed/
+extracted/
